@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Handmade gift hampers for birthdays, festivals and special days. Home business in Palsikar Colony, Indore.">
+  <title>Hampers | Tohfa Tales - Gift Hampers, Indore</title>
+  <!-- Google Fonts: Playfair for headings (looks elegant), Poppins for normal text -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== Navbar (same on every page) ===== -->
+  <header>
+    <div class="container nav">
+      <!-- using the business's own logo (I did not design a new one) -->
+      <!-- Tohfa Tales logo + name. If the logo file is missing only the name shows -->
+      <a href="index.html" class="brand">
+        <img src="images/logo.png" alt="Tohfa Tales logo" class="logo" onerror="this.style.display='none'">
+        <span class="brand-text">Tohfa <span>Tales</span></span>
+      </a>
+      <button class="menu-btn" aria-label="Open menu">☰</button>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="hampers.html" class="active">Hampers</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container"><h1>Our Hampers</h1><p>Every hamper can be customised. Prices range from ₹500 to ₹5,000 depending on what goes inside.</p></div>
+  </section>
+
+  <section>
+    <div class="container">
+      <!-- filter buttons, the JS shows/hides cards using data-type -->
+      <!-- categories = the occasions Tanish gave in the interview -->
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="wedding">Wedding</button>
+        <button class="filter-btn" data-filter="babyshower">Baby Shower</button>
+        <button class="filter-btn" data-filter="birthday">Birthday</button>
+        <button class="filter-btn" data-filter="celebration">Celebrations</button>
+        <button class="filter-btn" data-filter="festive">Festive</button>
+        <button class="filter-btn" data-filter="custom">Custom</button>
+      </div>
+      <div class="grid-3">
+        <div class="card hamper reveal" data-type="wedding">
+          <div class="photo no-photo"><img src="images/logo.png" alt="Tohfa Tales"></div>
+          <div class="card-body">
+            <h3>Wedding Hamper</h3>
+            <p>Made to order for the couple or the family. Tell us the theme and we'll curate it.</p>
+            <p class="price">₹500 – ₹5,000</p>
+            <button class="btn enquire-btn" data-hamper="Wedding Hamper">Order on Instagram</button>
+          </div>
+        </div>
+        <div class="card hamper reveal" data-type="babyshower">
+          <div class="photo"><img src="images/tt-baby-boy-hamper.jpg" alt="Baby Shower Hamper" loading="lazy"></div>
+          <div class="card-body">
+            <h3>Baby Shower Hamper</h3>
+            <p>Toys, activity and colouring books, crayons, snacks, teddy cut-outs and a balloon bunch, with the baby's name.</p>
+            <p class="price">Starting from ₹3,500</p>
+            <button class="btn enquire-btn" data-hamper="Baby Shower Hamper">Order on Instagram</button>
+          </div>
+        </div>
+        <div class="card hamper reveal" data-type="birthday">
+          <div class="photo"><img src="images/tt-birthday-cake-tray.jpg" alt="Birthday Cake Tray" loading="lazy"></div>
+          <div class="card-body">
+            <h3>Birthday Cake Tray</h3>
+            <p>Chocolate cake, a box of fresh roses, chocolate bars and balloons, all on one tray.</p>
+            <p class="price">Starting from ₹2,000</p>
+            <button class="btn enquire-btn" data-hamper="Birthday Cake Tray">Order on Instagram</button>
+          </div>
+        </div>
+        <div class="card hamper reveal" data-type="celebration">
+          <div class="photo"><img src="images/tt-anniversary-tray.jpg" alt="Anniversary Tray" loading="lazy"></div>
+          <div class="card-body">
+            <h3>Anniversary Tray</h3>
+            <p>Dry fruit jars, Ferrero Rocher, chocolates, couple figurines and flowers, with a special anniversary topper.</p>
+            <p class="price">Starting from ₹3,000</p>
+            <button class="btn enquire-btn" data-hamper="Anniversary Tray">Order on Instagram</button>
+          </div>
+        </div>
+        <div class="card hamper reveal" data-type="festive">
+          <div class="photo no-photo"><img src="images/logo.png" alt="Tohfa Tales"></div>
+          <div class="card-body">
+            <h3>Festive Hamper</h3>
+            <p>Made to order for Diwali, Rakhi and other festivals. Pick the sweets, snacks and décor.</p>
+            <p class="price">₹500 – ₹5,000</p>
+            <button class="btn enquire-btn" data-hamper="Festive Hamper">Order on Instagram</button>
+          </div>
+        </div>
+        <div class="card hamper reveal" data-type="custom">
+          <div class="photo"><img src="images/tt-rose-chocolate-box.jpg" alt="Rose &amp; Chocolate Box" loading="lazy"></div>
+          <div class="card-body">
+            <h3>Rose &amp; Chocolate Box</h3>
+            <p>Fresh roses in a hat box with dark chocolate bars and a satin ribbon.</p>
+            <p class="price">Price on request</p>
+            <button class="btn enquire-btn" data-hamper="Rose &amp; Chocolate Box">Order on Instagram</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="container"><h2>Don't see what you want?</h2><p>Share your idea and budget and we'll build it for you.</p><a href="contact.html" class="btn">Ask for a custom hamper</a></div>
+  </section>
+
+  <!-- ===== Footer (same on every page) ===== -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Tohfa Tales</h4>
+          <p>Handmade gift hampers, packed at home with care in Palsikar Colony, Indore.</p>
+        </div>
+        <div>
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="hampers.html">Hampers</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Reach us</h4>
+          <ul>
+            <li><a href="https://www.instagram.com/tohfatales__/" target="_blank">📷 @tohfatales__</a></li>
+            <li>🕒 Mon to Sat, 10 AM to 10 PM</li>
+            <li>📍 Palsikar Colony, Indore</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span class="year"></span> Tohfa Tales. Website made by Kanishka Wadhwani with permission from Tanish Takhtani, as a student project (BBA DBE, IIM Bangalore).</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- floating Instagram DM button (owner didn't want a phone number on the site) -->
+  <a href="https://ig.me/m/tohfatales__" class="dm-float" target="_blank" aria-label="Message us on Instagram">💬</a>
+
+  <script src="script.js"></script>
+</body>
+</html>

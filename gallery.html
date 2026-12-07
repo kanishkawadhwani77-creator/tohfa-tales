@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Handmade gift hampers for birthdays, festivals and special days. Home business in Palsikar Colony, Indore.">
+  <title>Gallery | Tohfa Tales - Gift Hampers, Indore</title>
+  <!-- Google Fonts: Playfair for headings (looks elegant), Poppins for normal text -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== Navbar (same on every page) ===== -->
+  <header>
+    <div class="container nav">
+      <!-- using the business's own logo (I did not design a new one) -->
+      <!-- Tohfa Tales logo + name. If the logo file is missing only the name shows -->
+      <a href="index.html" class="brand">
+        <img src="images/logo.png" alt="Tohfa Tales logo" class="logo" onerror="this.style.display='none'">
+        <span class="brand-text">Tohfa <span>Tales</span></span>
+      </a>
+      <button class="menu-btn" aria-label="Open menu">☰</button>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="hampers.html">Hampers</a></li>
+          <li><a href="gallery.html" class="active">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container"><h1>Gallery</h1><p>Some hampers we've made. Click a photo to see it bigger.</p></div>
+  </section>
+
+  <section>
+    <div class="container">
+      <!-- photos shared by Tanish. To add more, put them in images/ and copy one line -->
+      <div class="gallery">
+        <div class="photo reveal"><img src="images/tt-anniversary-tray.jpg" alt="50th anniversary tray" loading="lazy"></div>
+        <div class="photo reveal"><img src="images/tt-baby-boy-hamper.jpg" alt="Baby boy hamper" loading="lazy"></div>
+        <div class="photo reveal"><img src="images/tt-birthday-cake-tray.jpg" alt="Birthday cake tray" loading="lazy"></div>
+        <div class="photo reveal"><img src="images/tt-rose-chocolate-box.jpg" alt="Rose and chocolate box" loading="lazy"></div>
+        <div class="photo reveal"><img src="images/tt-pink-rose-box.jpg" alt="Pink rose gift box" loading="lazy"></div>
+        <a href="https://www.instagram.com/tohfatales__/" target="_blank" class="photo reveal insta-tile">See more on Instagram<br><strong>@tohfatales__</strong></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- popup for gallery photos -->
+  <div class="lightbox">
+    <button class="lightbox-close" aria-label="Close">×</button>
+    <div class="lightbox-content"></div>
+  </div>
+
+  <!-- ===== Footer (same on every page) ===== -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Tohfa Tales</h4>
+          <p>Handmade gift hampers, packed at home with care in Palsikar Colony, Indore.</p>
+        </div>
+        <div>
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="hampers.html">Hampers</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Reach us</h4>
+          <ul>
+            <li><a href="https://www.instagram.com/tohfatales__/" target="_blank">📷 @tohfatales__</a></li>
+            <li>🕒 Mon to Sat, 10 AM to 10 PM</li>
+            <li>📍 Palsikar Colony, Indore</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span class="year"></span> Tohfa Tales. Website made by Kanishka Wadhwani with permission from Tanish Takhtani, as a student project (BBA DBE, IIM Bangalore).</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- floating Instagram DM button (owner didn't want a phone number on the site) -->
+  <a href="https://ig.me/m/tohfatales__" class="dm-float" target="_blank" aria-label="Message us on Instagram">💬</a>
+
+  <script src="script.js"></script>
+</body>
+</html>

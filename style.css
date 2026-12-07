@@ -1,0 +1,381 @@
+/* =========================================================
+   style.css - main stylesheet for the gift hamper website
+   Made by: [Your Name], BBA DBE, IIM Bangalore (Sem 1 project)
+   I kept all the colours in one place (:root) so that if
+   Tanish wants different colours later I only change them here.
+   ========================================================= */
+
+:root {
+  --cream: #fbf5ee;      /* background, feels like gift wrapping paper */
+  --blush: #f4e1d4;      /* soft peach for banners */
+  --wine: #aa3c25;       /* main colour = the terracotta red from the Tohfa Tales logo */
+  --wine-dark: #85301d;
+  --gold: #c99a4b;       /* small highlights (ribbon colour) */
+  --text: #3a2a2a;
+  --muted: #7d6a66;
+  --white: #ffffff;
+  --radius: 14px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background: var(--cream);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+h1, h2, h3 { font-family: "Playfair Display", Georgia, serif; color: var(--wine); line-height: 1.25; }
+
+a { color: var(--wine); }
+
+img { max-width: 100%; display: block; }
+
+.container { width: 90%; max-width: 1100px; margin: 0 auto; }
+
+/* ---------- Navbar ---------- */
+header {
+  background: var(--white);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 0;
+}
+
+/* no logo because the business doesn't have one, so just the name in a nice font */
+.brand {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--wine);
+  text-decoration: none;
+}
+
+.brand-text span { color: var(--gold); }
+.brand { display: flex; align-items: center; gap: 10px; }
+.logo { height: 52px; width: auto; }
+
+.nav-links { display: flex; gap: 28px; list-style: none; }
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 500;
+  padding-bottom: 4px;
+  border-bottom: 2px solid transparent;
+  transition: border-color 0.2s;
+}
+
+.nav-links a:hover,
+.nav-links a.active { border-color: var(--gold); color: var(--wine); }
+
+/* hamburger button, only shows on mobile */
+.menu-btn {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 1.8rem;
+  color: var(--wine);
+  cursor: pointer;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-block;
+  background: var(--wine);
+  color: var(--white);
+  padding: 12px 26px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 500;
+  border: 2px solid var(--wine);
+  cursor: pointer;
+  font-size: 1rem;
+  font-family: inherit;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.btn:hover { background: var(--wine-dark); transform: translateY(-2px); }
+
+.btn-outline { background: transparent; color: var(--wine); }
+.btn-outline:hover { background: var(--wine); color: var(--white); }
+
+/* ---------- Hero (home page top) ---------- */
+.hero { padding: 70px 0; }
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.tag {
+  display: inline-block;
+  background: var(--blush);
+  color: var(--wine);
+  padding: 4px 14px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  margin-bottom: 14px;
+}
+
+.hero h1 { font-size: 2.8rem; margin-bottom: 16px; }
+.hero p { color: var(--muted); margin-bottom: 26px; font-size: 1.05rem; }
+.hero .btn { margin-right: 10px; margin-bottom: 10px; }
+
+/* photo boxes - until real photos come these show a label.
+   To add a real photo just put <img src="images/xyz.jpg"> inside */
+.photo {
+  background: linear-gradient(135deg, var(--blush), #ead2b8);
+  border-radius: var(--radius);
+  min-height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--wine);
+  font-size: 0.9rem;
+  text-align: center;
+  padding: 10px;
+  overflow: hidden;
+}
+
+.photo:has(img) { padding: 0; }
+.photo img { width: 100%; height: 100%; object-fit: cover; }
+
+.hero .photo { height: 440px; }
+
+/* ---------- Sections ---------- */
+section { padding: 60px 0; }
+
+.section-title { text-align: center; margin-bottom: 40px; }
+.section-title h2 { font-size: 2.1rem; }
+.section-title p { color: var(--muted); }
+
+.alt-bg { background: var(--white); }
+
+.page-banner {
+  background: var(--blush);
+  padding: 50px 0;
+  text-align: center;
+}
+.page-banner h1 { font-size: 2.4rem; }
+.page-banner p { color: var(--muted); }
+
+/* ---------- Cards (hampers / features) ---------- */
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 26px;
+}
+
+.card {
+  background: var(--white);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: 0 4px 18px rgba(170,60,37,0.08);
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.card:hover { transform: translateY(-6px); box-shadow: 0 10px 26px rgba(170,60,37,0.15); }
+
+.card .photo { border-radius: 0; height: 260px; }
+
+.card-body { padding: 20px; }
+.card-body h3 { margin-bottom: 8px; font-size: 1.25rem; }
+.card-body p { color: var(--muted); font-size: 0.95rem; margin-bottom: 12px; }
+.price { font-weight: 600; color: var(--wine); margin-bottom: 12px; }
+
+.feature { text-align: center; padding: 26px 20px; }
+.feature .icon { font-size: 2.2rem; margin-bottom: 10px; }
+
+/* filter buttons on hampers page */
+.filters { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 30px; }
+.filter-btn {
+  background: var(--white);
+  border: 1px solid var(--wine);
+  color: var(--wine);
+  padding: 8px 18px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-family: inherit;
+}
+.filter-btn.active, .filter-btn:hover { background: var(--wine); color: var(--white); }
+
+/* ---------- Steps (how to order) ---------- */
+.steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; counter-reset: step; }
+.step { background: var(--white); padding: 24px; border-radius: var(--radius); text-align: center; }
+.step::before {
+  counter-increment: step;
+  content: counter(step);
+  display: inline-flex;
+  width: 40px; height: 40px;
+  align-items: center; justify-content: center;
+  border-radius: 50%;
+  background: var(--gold);
+  color: var(--white);
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+/* ---------- Testimonials slider ---------- */
+.testimonial-box { max-width: 700px; margin: 0 auto; text-align: center; }
+.testimonial { display: none; font-size: 1.1rem; font-style: italic; }
+.testimonial.show { display: block; animation: fade 0.6s; }
+.testimonial span { display: block; margin-top: 12px; font-style: normal; color: var(--wine); font-weight: 600; }
+.dots { margin-top: 18px; }
+.dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--blush); margin: 0 4px; cursor: pointer; }
+.dot.active { background: var(--wine); }
+
+@keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+
+/* ---------- About page ---------- */
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
+.two-col p { margin-bottom: 14px; }
+.quote {
+  border-left: 4px solid var(--gold);
+  padding: 10px 18px;
+  font-style: italic;
+  color: var(--wine);
+  background: var(--white);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  margin: 20px 0;
+}
+
+/* ---------- Gallery ---------- */
+.gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.gallery .photo { height: 420px; cursor: pointer; transition: transform 0.2s; }
+.gallery .photo:hover { transform: scale(1.02); }
+
+/* lightbox (popup when you click a gallery photo) */
+.lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.8);
+  z-index: 200;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+.lightbox.open { display: flex; }
+.lightbox-content { max-width: 800px; width: 100%; }
+.lightbox-content .photo { height: 80vh; }
+.lightbox-content .photo img { object-fit: contain; }
+.lightbox-close { position: absolute; top: 20px; right: 30px; color: #fff; font-size: 2.4rem; cursor: pointer; background: none; border: none; }
+
+/* ---------- Contact ---------- */
+.contact-grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 40px; }
+.contact-grid h2 { margin-bottom: 16px; }
+.info-item { margin-bottom: 18px; }
+.info-item strong { display: block; color: var(--wine); }
+
+form { background: var(--white); padding: 30px; border-radius: var(--radius); box-shadow: 0 4px 18px rgba(170,60,37,0.08); }
+.form-group { margin-bottom: 16px; }
+label { display: block; margin-bottom: 6px; font-weight: 500; font-size: 0.95rem; }
+input, select, textarea {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1px solid #e0cfc9;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  background: var(--cream);
+}
+input:focus, select:focus, textarea:focus { outline: 2px solid var(--gold); border-color: transparent; }
+.error-msg { color: #c0392b; font-size: 0.85rem; margin-top: 4px; display: none; }
+.form-note { font-size: 0.85rem; color: var(--muted); margin-top: 10px; }
+
+.map { margin-top: 20px; border-radius: var(--radius); overflow: hidden; }
+.map iframe { width: 100%; height: 250px; border: 0; }
+
+/* ---------- FAQ ---------- */
+.faq-item { background: var(--white); border-radius: 10px; margin-bottom: 12px; overflow: hidden; }
+.faq-q { width: 100%; text-align: left; padding: 16px 20px; background: none; border: none; font-size: 1rem; font-family: inherit; font-weight: 500; cursor: pointer; display: flex; justify-content: space-between; color: var(--text); }
+.faq-a { max-height: 0; overflow: hidden; transition: max-height 0.3s; padding: 0 20px; color: var(--muted); }
+.faq-item.open .faq-a { max-height: 200px; padding-bottom: 16px; }
+
+/* ---------- CTA strip ---------- */
+.cta { background: var(--wine); color: var(--white); text-align: center; padding: 50px 0; }
+.cta h2 { color: var(--white); margin-bottom: 10px; }
+.cta .btn { background: var(--gold); border-color: var(--gold); margin-top: 16px; }
+
+/* ---------- Footer ---------- */
+footer { background: #2b1d1f; color: #d9c9c4; padding: 40px 0 20px; font-size: 0.92rem; }
+.footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 30px; margin-bottom: 20px; }
+footer h4 { color: var(--white); margin-bottom: 10px; }
+footer a { color: #d9c9c4; text-decoration: none; }
+footer a:hover { color: var(--gold); }
+footer ul { list-style: none; }
+.footer-bottom { border-top: 1px solid #4a3638; padding-top: 16px; text-align: center; font-size: 0.85rem; }
+
+/* floating Instagram DM button */
+.dm-float {
+  position: fixed;
+  bottom: 22px;
+  right: 22px;
+  background: linear-gradient(45deg, #f09433, #dc2743, #bc1888);
+  color: #fff;
+  width: 56px; height: 56px;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.6rem;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+  z-index: 150;
+}
+
+/* scroll reveal effect (script.js adds .visible) */
+.reveal { opacity: 0; transform: translateY(30px); transition: all 0.7s ease; }
+.reveal.visible { opacity: 1; transform: none; }
+
+/* =========================================================
+   RESPONSIVE - tablets and phones
+   ========================================================= */
+@media (max-width: 900px) {
+  .grid-3, .gallery { grid-template-columns: repeat(2, 1fr); }
+  .steps { grid-template-columns: repeat(2, 1fr); }
+  .hero h1 { font-size: 2.2rem; }
+}
+
+@media (max-width: 700px) {
+  .menu-btn { display: block; }
+
+  /* menu becomes a dropdown on phones */
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--white);
+    flex-direction: column;
+    gap: 0;
+    box-shadow: 0 8px 12px rgba(0,0,0,0.06);
+  }
+  .nav-links.open { display: flex; }
+  .nav-links li { border-top: 1px solid #f0e6e3; }
+  .nav-links a { display: block; padding: 14px 5%; border: none; }
+
+  .hero-grid, .two-col, .contact-grid, .footer-grid { grid-template-columns: 1fr; }
+  .grid-3, .gallery, .steps { grid-template-columns: 1fr; }
+  .hero { padding: 40px 0; text-align: center; }
+  .hero .photo { height: 320px; }
+  .gallery .photo { height: 340px; }
+  section { padding: 45px 0; }
+}
+
+/* last gallery tile links to Instagram for more photos */
+.insta-tile { text-decoration: none; flex-direction: column; font-size: 1.1rem; background: linear-gradient(135deg, var(--wine), #d0764f); color: #fff; }
+.photo.no-photo { background: var(--cream); }
+.photo.no-photo img { width: 55%; height: auto; object-fit: contain; }

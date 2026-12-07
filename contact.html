@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Handmade gift hampers for birthdays, festivals and special days. Home business in Palsikar Colony, Indore.">
+  <title>Contact | Tohfa Tales - Gift Hampers, Indore</title>
+  <!-- Google Fonts: Playfair for headings (looks elegant), Poppins for normal text -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== Navbar (same on every page) ===== -->
+  <header>
+    <div class="container nav">
+      <!-- using the business's own logo (I did not design a new one) -->
+      <!-- Tohfa Tales logo + name. If the logo file is missing only the name shows -->
+      <a href="index.html" class="brand">
+        <img src="images/logo.png" alt="Tohfa Tales logo" class="logo" onerror="this.style.display='none'">
+        <span class="brand-text">Tohfa <span>Tales</span></span>
+      </a>
+      <button class="menu-btn" aria-label="Open menu">☰</button>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="hampers.html">Hampers</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container"><h1>Order / Enquire</h1><p>Fill the form, we copy your order details and open our Instagram DM. Just paste and send!</p></div>
+  </section>
+
+  <section>
+    <div class="container contact-grid">
+      <div class="reveal">
+        <h2>Get in touch</h2>
+        <div class="info-item"><strong>📍 Location</strong>Palsikar Colony, Indore (home business)</div>
+        <div class="info-item"><strong>📷 Instagram</strong><a href="https://www.instagram.com/tohfatales__/" target="_blank">@tohfatales__</a></div>
+        <div class="info-item"><strong>🕒 Timings</strong>Monday to Saturday, 10 AM to 10 PM</div>
+        <div class="info-item"><strong>💸 Price range</strong>₹500 to ₹5,000, fully customised</div>
+        <div class="map">
+          <!-- only shows the colony, not the exact house, for the owner's privacy -->
+          <iframe src="https://maps.google.com/maps?q=Palsikar%20Colony%2C%20Indore&z=15&output=embed" loading="lazy" title="Map of Palsikar Colony, Indore"></iframe>
+        </div>
+      </div>
+
+      <form id="enquiry-form" class="reveal" novalidate>
+        <div class="form-group">
+          <label for="name">Your name *</label>
+          <input type="text" id="name" placeholder="e.g. Riya Sharma">
+          <p class="error-msg">Please enter your name</p>
+        </div>
+        <div class="form-group">
+          <label for="phone">Mobile number * <small>(only so we can reach you)</small></label>
+          <input type="tel" id="phone" placeholder="10 digit number" maxlength="10">
+          <p class="error-msg">Enter a valid 10 digit mobile number</p>
+        </div>
+        <div class="form-group">
+          <label for="occasion">Occasion *</label>
+          <select id="occasion">
+            <option value="">-- Select --</option>
+            <option>Wedding</option>
+            <option>Baby Shower</option>
+            <option>Birthday</option>
+            <option>Celebration</option>
+            <option>Festival</option>
+            <option>Other</option>
+          </select>
+          <p class="error-msg">Please choose an occasion</p>
+        </div>
+        <div class="form-group">
+          <label for="budget">Budget</label>
+          <select id="budget">
+            <option value="">Not sure</option>
+            <option>₹500 - ₹1,000</option>
+            <option>₹1,000 - ₹2,500</option>
+            <option>₹2,500 - ₹5,000</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="date">Needed by</label>
+          <input type="date" id="date">
+        </div>
+        <div class="form-group">
+          <label for="message">Anything else?</label>
+          <textarea id="message" rows="4" placeholder="Items you want, theme colour, name on card..."></textarea>
+        </div>
+        <button type="submit" class="btn">Send via Instagram</button>
+        <p id="form-success" class="form-note" style="display:none;color:green">✓ Your order details are copied. Paste them in the Instagram chat that just opened and press send!</p>
+        <p class="form-note">* required. Your details only go to us in the Instagram chat.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FAQ accordion -->
+  <section class="alt-bg">
+    <div class="container" style="max-width:760px">
+      <div class="section-title reveal"><h2>FAQs</h2></div>
+      <div class="faq-item"><button class="faq-q">How do I order? <span>+</span></button><div class="faq-a"><p>Send us a DM on Instagram (@tohfatales__) or fill the order form above. We'll confirm the items, budget and date with you.</p></div></div>
+      <div class="faq-item"><button class="faq-q">When can I contact you? <span>+</span></button><div class="faq-a"><p>Monday to Saturday, 10 AM to 10 PM.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Can I choose what goes in the hamper? <span>+</span></button><div class="faq-a"><p>Yes! All our hampers are customised. Tell us the occasion, budget and anything special, and we'll curate it.</p></div></div>
+      <div class="faq-item"><button class="faq-q">What is the price range? <span>+</span></button><div class="faq-a"><p>Hampers start at ₹500 and go up to ₹5,000, depending on the items.</p></div></div>
+    </div>
+  </section>
+
+  <!-- ===== Footer (same on every page) ===== -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Tohfa Tales</h4>
+          <p>Handmade gift hampers, packed at home with care in Palsikar Colony, Indore.</p>
+        </div>
+        <div>
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="hampers.html">Hampers</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Reach us</h4>
+          <ul>
+            <li><a href="https://www.instagram.com/tohfatales__/" target="_blank">📷 @tohfatales__</a></li>
+            <li>🕒 Mon to Sat, 10 AM to 10 PM</li>
+            <li>📍 Palsikar Colony, Indore</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span class="year"></span> Tohfa Tales. Website made by Kanishka Wadhwani with permission from Tanish Takhtani, as a student project (BBA DBE, IIM Bangalore).</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- floating Instagram DM button (owner didn't want a phone number on the site) -->
+  <a href="https://ig.me/m/tohfatales__" class="dm-float" target="_blank" aria-label="Message us on Instagram">💬</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
